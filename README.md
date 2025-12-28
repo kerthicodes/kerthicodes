@@ -49,6 +49,16 @@ A passionate Computer Science student who enjoys learning technology, problem-so
 
 ---
 
+## 🖥️ Projects
+
+- Design Thinking
+  <p>NEUROGUIDE</p>
+  
+- Digital Logic Project
+  <p>ELECTRONIC LIFT/ ELEVATOR CONTROLLER SYSTEM</p>
+  <p>(Simulation Using Deeds Software)</p>
+---
+
 ## 📫 Contact Me
 <a href="mailto:yourname@gmail.com">
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/gmail.svg" width="30" height="30" />
