@@ -60,9 +60,9 @@ A passionate Computer Science student who enjoys learning technology, problem-so
 ---
 
 ## 📫 Contact Me
-<a href="mailto:yourname@gmail.com">
+<a href="mailto:kerthigavijayan@gmail.com">
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/gmail.svg" width="30" height="30" />
 </a>
-<a href="https://www.linkedin.com/in/your-username">
+<a href="https://www.linkedin.com/in/kerthiga-vijayan-686350399/">
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" width="30" height="30" />
 </a>
